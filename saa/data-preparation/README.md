@@ -8,7 +8,7 @@ El itinerario es una visión general básica de los pasos que casi cualquier mod
 
 | # | Nivel | Elemento | Contenido |
 | --- | --- | --- | --- |
-| 1 | estándar | [Valores ausentes](missing_values.ipynb) | Por qué falta un valor cambia lo que puedes hacer con ello; eliminar, rellenar con un estadístico, marcar, rellenar a partir de filas parecidas o de las demás columnas, dejárselo al modelo; qué supone cada opción |
+| 1 | estándar | [Valores ausentes](missing_values.ipynb) | Por qué falta un valor cambia lo que puedes hacer con ello; valores ausentes escondidos como 0 o "?", y valores que no existen en lugar de ser desconocidos; dejárselos al modelo, rellenar con un estadístico, marcar, eliminar columnas o filas; qué supone cada opción |
 | 2 | estándar | [Codificar categorías](categorical_encoding.ipynb) | Codificación ordinal y *one-hot*, y cuándo es incorrecta cada una; categorías que solo aparecen en datos nuevos; categorías con muchos valores: agrupar las raras y la codificación por objetivo (*target encoding*) |
 | 3 | estándar | [Escalar variables numéricas](feature_scaling.ipynb) | Qué modelos necesitan escalado y por qué (distancias, gradientes, penalizaciones), y cuáles no (árboles); escalado min-max, estándar, robusto y max-abs comparados sobre la misma columna; escalar el objetivo |
 | | profundización | [Valores atípicos y valores topados](complementary/outliers.ipynb) | Un error, un caso raro o una población distinta; reglas para encontrarlos y por qué la habitual se deja engañar por los propios atípicos; los valores topados, que no son atípicos; conservar, recortar, transformar o marcar |
