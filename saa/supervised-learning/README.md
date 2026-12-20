@@ -27,6 +27,7 @@ Los notebooks se agrupan por lo que enseñan: `algorithms/` (cómo aprende cada 
 | # | Nivel | Elemento | Contenido |
 | --- | --- | --- | --- |
 | 9 | ★ básico | [k vecinos más cercanos](algorithms/neighbours/knn.ipynb) | Un modelo que guarda ejemplos en lugar de aprender parámetros, y predice a partir de los más parecidos; por qué importa el escalado; elegir *k* |
+| | profundización | [El error de entrenamiento de k-NN](algorithms/neighbours/complementary/knn_training_error.ipynb) | Por qué el propio objetivo de cada fila de entrenamiento reduce el error de entrenamiento de k-NN; dejar la fila fuera de sus propios vecinos mide el modelo con honestidad y elige *k* sin el conjunto de prueba; validación cruzada dejando uno fuera |
 | | profundización | [Pesos uniformes y por distancia](algorithms/neighbours/complementary/knn_weights.ipynb) | Cómo cambia la frontera de decisión al ponderar los vecinos por su distancia, y por qué eso deja sin sentido la exactitud de entrenamiento |
 | 10 | ★ básico | [Análisis de errores: dónde falla un modelo](evaluation/error_analysis.ipynb) | Mirar los errores en lugar de su media: por grupo, en un mapa, a lo largo del tiempo, en cada dirección; convertir lo que encuentres en la siguiente variable o el siguiente modelo |
 

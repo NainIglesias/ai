@@ -18,7 +18,7 @@ La tokenización es increíblemente útil.   La| token|ización| es| increíble|
 A tokenización é incriblemente útil.      A| token|ización| é| in|crib|lement|e| útil|.      10 tokens
 ```
 
-El inglés necesita menos tokens porque el texto a partir del que se construyen los tokenizadores es mayoritariamente inglés. Esto importa porque los modelos están limitados, y se cobran, por tokens: el mismo contenido en español o en gallego cuesta más de ambas cosas.
+El inglés suele necesitar menos tokens, en gran parte porque la mayor parte del texto a partir del que se construyen los tokenizadores es inglés. Esto importa porque los modelos están limitados, y se cobran, por tokens: el mismo contenido en español o en gallego cuesta más de ambas cosas.
 
 ### Predecir el siguiente token
 
@@ -86,4 +86,4 @@ Para responder sobre documentos que un modelo nunca vio, o que cambiaron despué
 
 - **Modelos multimodales:** reciben imágenes, audio o vídeo como entrada, convertidos también en una secuencia de tokens, y algunos también los producen.
 - ***Embeddings*:** un tipo de modelo relacionado convierte un texto entero en una lista de números, un vector, de forma que textos con significados parecidos tengan vectores cercanos entre sí. Así es como las aplicaciones buscan por significado, y a menudo como RAG encuentra sus pasajes. Cómo se aprenden los *embeddings* forma parte del tema sobre cómo funcionan los modelos de lenguaje *(próximamente)*.
-- **Modelos de pesos abiertos y cerrados:** algunas empresas publican los pesos de un modelo, sus parámetros aprendidos, para que cualquiera pueda descargarlo y ejecutarlo en su propio ordenador, con una herramienta como Ollama, sin que sus datos salgan de él. Otros solo se pueden usar a través de la API de la empresa, pagando por token. Pesos abiertos no es lo mismo que código abierto: los datos y el código de entrenamiento normalmente no se publican, y la licencia puede restringir cómo se usa el modelo. Cómo llamar a ambos tipos se explica en el tema sobre construir con modelos de lenguaje *(próximamente)*.
+- **Modelos de pesos abiertos y cerrados:** algunas empresas publican los pesos de un modelo, sus parámetros aprendidos, para que cualquiera pueda descargarlo y ejecutarlo en su propio ordenador, con una herramienta como Ollama, sin que sus datos salgan de él. Otros solo se pueden usar a través de la API de la empresa, pagando por token. Pesos abiertos no es lo mismo que código abierto: los datos y el código de entrenamiento normalmente no se publican, y la licencia puede restringir cómo se usa el modelo. Cómo llamar a ambos tipos se explica en [Construir con modelos de lenguaje](../../../pia/llm-apps/README.md).

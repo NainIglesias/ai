@@ -1,6 +1,6 @@
 # Inteligencia Artificial 2026/27
 
-> 🇪🇸 **Traducción al español** del repositorio original de [avidaldo/ai](https://github.com/avidaldo/ai) hasta el commit 0ce79928553282385bdb08b722a9c4dfe28b8e30, hecha por un alumno para ayudar a los compañeros. La versión de referencia es siempre la original en inglés: si algo no cuadra, consúltala.
+> 🇪🇸 **Traducción al español** del repositorio original de [avidaldo/ai](https://github.com/avidaldo/ai) hasta el commit c418fde90bd09a6b322e79f793eb39cb9179bbeb, hecha por un alumno para ayudar a los compañeros. La versión de referencia es siempre la original en inglés: si algo no cuadra, consúltala.
 
 Materiales de dos módulos del curso de especialización en Inteligencia Artificial y Big Data, impartidos juntos como un único itinerario:
 
@@ -33,7 +33,7 @@ Cada etapa pertenece a un módulo: si solo cursas uno, sigue sus filas, más dos
 <tr><td align="right">3</td><td>🟧 Python para IA</td><td><a href="pia/setup/README.md#python-para-ia">Por qué Python domina la IA</a>, aunque sea lento</td><td nowrap>19 oct – 1 nov</td></tr>
 <tr><td align="right">4</td><td>🟧 Trabajar con datos</td><td><a href="pia/python-data-essentials/README.md">Lo esencial de Python para datos</a>: NumPy para arrays y pandas para tablas</td><td nowrap>26 oct – 6 dic</td></tr>
 <tr><td align="right">5</td><td>🟦 Aprendizaje supervisado</td><td><a href="saa/supervised-learning/README.md">Aprendizaje supervisado</a>: regresión, clasificación y cómo saber si un modelo de verdad funciona; <a href="saa/data-preparation/README.md">Preparación de datos</a> tras su parte 3; el proyecto de valoración de viviendas, en paralelo, hasta Navidad; la parte 4, clasificación, del 25 al 31 ene</td><td nowrap>9 nov – 31 ene</td></tr>
-<tr><td align="right">6</td><td>🟧 Construir con modelos de lenguaje</td><td>Modelos locales y remotos, prompts, salida estructurada, probar un componente que usa un modelo <em>(próximamente)</em></td><td nowrap>7 dic – 17 ene</td></tr>
+<tr><td align="right">6</td><td>🟧 Construir con modelos de lenguaje</td><td><a href="pia/llm-apps/README.md">Construir con modelos de lenguaje</a>: modelos locales y remotos, prompts, salida estructurada, probar y medir un componente que usa un modelo</td><td nowrap>7 dic – 17 ene</td></tr>
 <tr><td></td><td colspan="2"><em>Navidad</em></td><td nowrap><em>22 dic – 7 ene</em></td></tr>
 <tr><td align="right">7</td><td>🟧 Servir modelos</td><td>Un modelo detrás de una API web y una demo, en un contenedor, desplegado <em>(próximamente)</em></td><td nowrap>18–31 ene</td></tr>
 <tr><th colspan="4"></th></tr>
@@ -77,12 +77,12 @@ Repositorios públicos de los que haces fork y que vas desarrollando a lo largo 
 | Proyecto | Módulo | Qué construyes | Empieza |
 | --- | --- | --- | --- |
 | [numpy-mnist](https://github.com/avidaldo/numpy-mnist) | PIA | Imágenes como arrays de NumPy, con Git, tests e integración continua. Guarda tus soluciones: volverán más adelante en el curso | Haz fork en la etapa 1 y resuelve sus ejercicios en la etapa 4 |
-| [Asistente de normativa](https://github.com/avidaldo/fp-regulations-assistant) | PIA | Un asistente que ayuda a un profesor a responder las preguntas del alumnado sobre la normativa de formación profesional, citando los artículos en vigor | Etapa 4, al final de [Lo esencial de Python para datos](pia/python-data-essentials/README.md#itinerario) |
+| [Asistente de normativa](https://github.com/avidaldo/fp-regulations-assistant) | PIA | Un asistente que ayuda a un profesor a responder las preguntas del alumnado sobre la normativa de formación profesional, citando los artículos en vigor | 14 dic, en la etapa 6, tras el notebook 9 de [Construir con modelos de lenguaje](pia/llm-apps/README.md#itinerario). Sus pasos y sus semanas: su [plan de trabajo](https://github.com/avidaldo/fp-regulations-assistant/blob/main/WORK_PLAN.md) |
 | [Valoración de viviendas](https://github.com/avidaldo/idealista18-avm) | SAA | Una estimación del precio de una vivienda a partir de anuncios reales, y de cuánto se puede confiar en cada estimación | 23 nov, en la etapa 5, tras el notebook 4 de [Aprendizaje supervisado](saa/supervised-learning/README.md#parte-1--regresión-de-principio-a-fin). Sus pasos y sus semanas: su [plan de trabajo](https://github.com/avidaldo/idealista18-avm/blob/main/WORK_PLAN.md) |
 
 Los dos proyectos más grandes los construye todo el grupo, un paso cada vez:
 
-- **Cada paso tiene una semana.** La valoración de viviendas enumera sus pasos y sus semanas en su [plan de trabajo](https://github.com/avidaldo/idealista18-avm/blob/main/WORK_PLAN.md), donde las instrucciones de cada paso aparecen cuando se abre, con la comprobación que demuestra que está hecho; el mensaje semanal del foro lo anuncia. Los pasos del asistente de normativa se piden en el mensaje semanal del foro. Haz tus preguntas en el foro o en la sesión semanal.
+- **Cada paso tiene una semana.** Cada proyecto enumera sus pasos y sus semanas en su plan de trabajo ([valoración de viviendas](https://github.com/avidaldo/idealista18-avm/blob/main/WORK_PLAN.md), [asistente de normativa](https://github.com/avidaldo/fp-regulations-assistant/blob/main/WORK_PLAN.md)), donde las instrucciones de cada paso aparecen cuando se abre, con la comprobación que demuestra que está hecho; el mensaje semanal del foro lo anuncia. Haz tus preguntas en el foro o en la sesión semanal.
 - **Trabaja en tu fork, en una rama para cada paso.** Si quieres feedback, abre un pull request desde esa rama con solo el trabajo de ese paso, indicando en su descripción a qué paso responde y de qué no estás seguro ([cómo](pia/setup/git_github.md#contribuir-con-un-pull-request)). Las traducciones, las notas y otros ficheros tuyos se quedan en tu fork. Un pull request es tu entrega: es voluntaria, recibe feedback y nunca se califica, aunque una vez aceptado cuenta como contribución.
 - **La solución del profesor llega con el siguiente paso**, con los buenos pull requests fusionados en ella o en su lugar. Tráela a tu fork antes de empezar el siguiente paso ([cómo](pia/setup/git_github.md#mantener-tu-fork-al-día)).
 

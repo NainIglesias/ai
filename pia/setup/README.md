@@ -23,3 +23,9 @@ Las herramientas de todo el curso, y por qué la IA se programa en Python.
 | 6 | ★ básico | [Por qué Python domina la IA](why_python.md) | Python describe, el código compilado calcula: una multiplicación de matrices desde un bucle de Python hasta una GPU |
 | | apoyo | [Tres en raya](https://github.com/avidaldo/python-tic-tac-toe) | Python desde lo básico hasta las clases, un juego cada vez, para quien necesite más práctica con el propio lenguaje; su segunda parte, minimax, es un algoritmo clásico para jugar |
 | | profundización | [compare-python-c-efficiency](https://github.com/avidaldo/compare-python-c-efficiency) | Mídelo tú mismo: la misma multiplicación en Python, C, NumPy y CUDA |
+
+### Ajustes para tus programas
+
+| # | Nivel | Elemento | Contenido |
+| --- | --- | --- | --- |
+| 7 | ★ básico | [Ajustes y secretos](settings_and_secrets.md) | Variables de entorno, ficheros `.env`, claves fuera de Git, ajustes tipados con `pydantic-settings`. Se lee junto con [Construir con modelos de lenguaje](../llm-apps/README.md), donde un programa necesita por primera vez una clave |
